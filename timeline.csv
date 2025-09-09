@@ -1,0 +1,5 @@
+Phase	Task	Owner	Start Date	End Date	Status
+Planning	Define Scope	Project Lead	9/9/2025	9/10/2025	? Complete
+Testing	Dry-run Migration	DevOps Team	9/11/2025	9/12/2025	? Pending
+Execution	Cutover To New Infrastructure	Infrastructure Team	9/13/2025	9/13/2025	? Pending
+Post Migration	UAT + Documentation	QA + Docs	9/14/2025	9/15/2025	? Pending
